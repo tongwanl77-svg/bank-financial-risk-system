@@ -1,0 +1,56 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Original datasets
+data/原始数据/
+
+# Large processed datasets
+data/processed/application_train_fe.csv
+data/processed/X_train.csv
+data/processed/X_valid.csv
+data/processed/X_train_encoded.csv
+data/processed/X_valid_encoded.csv
+data/processed/X_train_scaled.csv
+data/processed/X_valid_scaled.csv
+data/processed/y_train.csv
+
+# Temporary test output
+data/processed/batch_prediction_test.csv
+
+# Model artifacts not required by Streamlit app
+models/decision_tree_model.pkl
+models/encoded_columns.pkl
+models/encoding_columns.pkl
+models/feature_columns.pkl
+models/logistic_model.pkl
+models/logistic_model_tuned.pkl
+models/random_forest_calibrated.pkl
+models/random_forest_model.pkl
+models/random_forest_model_tuned.pkl
+# Full validation labels (local only)
+data/processed/y_valid.csv

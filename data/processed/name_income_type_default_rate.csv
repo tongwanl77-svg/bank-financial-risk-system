@@ -1,0 +1,9 @@
+﻿NAME_INCOME_TYPE,Customer_Count,Actual_Risk_Count,Actual_Risk_Rate
+Maternity leave,2,2,100.0
+Unemployed,5,3,60.0
+Working,31731,3106,9.788534871261541
+Commercial associate,14344,1012,7.05521472392638
+Pensioner,11228,617,5.495190594941218
+State servant,4185,225,5.376344086021505
+Businessman,1,0,0.0
+Student,7,0,0.0

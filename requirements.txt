@@ -1,0 +1,12 @@
+git status --short --untracked-files=all
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+streamlit
+plotly
+joblib
+jupyter
+openpyxl
+pyarrow
