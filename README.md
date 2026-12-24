@@ -43,8 +43,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone 你的GitHub仓库地址
-cd 你的项目目录
+git clone https://github.com/tongwanl77-svg/bank-financial-risk-system.git
+cd bank-financial-risk-system
 ```
 
 ### 2. 创建虚拟环境
